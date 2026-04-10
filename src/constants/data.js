@@ -1,0 +1,113 @@
+export const CATEGORIES = {
+  COMIDAS: 'COMIDAS',
+  CASAL: 'CASAL',
+  LIMPIEZA: 'LIMPIEZA',
+  BARRA: 'BARRA'
+};
+
+export const CATEGORIES_COLORS = {
+  [CATEGORIES.COMIDAS]: 'bg-amber-500',
+  [CATEGORIES.CASAL]: 'bg-emerald-500',
+  [CATEGORIES.LIMPIEZA]: 'bg-pink-500',
+  [CATEGORIES.BARRA]: 'bg-cyan-500'
+};
+
+export const CATEGORIES_TEXT_COLORS = {
+  [CATEGORIES.COMIDAS]: 'text-amber-600',
+  [CATEGORIES.CASAL]: 'text-emerald-600',
+  [CATEGORIES.LIMPIEZA]: 'text-pink-600',
+  [CATEGORIES.BARRA]: 'text-cyan-600'
+};
+
+export const INITIAL_PRODUCTS = [
+  // COMPRAS COMIDAS
+  { id: '1', name: 'Platos cartón', category: CATEGORIES.COMIDAS, stock: 0, price: 0 },
+  { id: '2', name: 'Cucharas', category: CATEGORIES.COMIDAS, stock: 0, price: 0 },
+  { id: '3', name: 'Tenedores', category: CATEGORIES.COMIDAS, stock: 0, price: 0 },
+  { id: '4', name: 'Servilletas', category: CATEGORIES.COMIDAS, stock: 0, price: 0 },
+  
+  // COMPRAS CASAL
+  { id: '5', name: 'Platos 13', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '6', name: 'Platos 17', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '7', name: 'Vaso agua 33', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '8', name: 'Vasos café', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '9', name: 'Palitos café', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '10', name: 'Mantel', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '11', name: 'Rollos papel cocina', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '12', name: 'Cucharas postre', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '13', name: 'Leche pack 6', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '14', name: 'Café', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '15', name: 'Azúcar', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '16', name: 'Sacarina', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '17', name: 'Manzanilla', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '18', name: 'Té', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '19', name: 'Papas', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '20', name: 'Cacahuetes', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '21', name: 'Aceitunas cocktail', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '22', name: 'Agua', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '23', name: 'Coca-Cola', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '24', name: 'Cola Zero', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '25', name: 'F. Limón', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '26', name: 'F. Naranja', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '27', name: 'Gaseosa', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '28', name: 'Vino', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '29', name: 'Cerveza litro', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '30', name: 'Terry', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '31', name: 'Maria Brizard', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '32', name: 'Licor hierbas', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+  { id: '33', name: 'Licor crema whisky', category: CATEGORIES.CASAL, stock: 0, price: 0 },
+
+  // GASTOS LIMPIEZA
+  { id: '34', name: 'Bolsas basura', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '35', name: 'Servilletas Zic-Zac', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '36', name: 'Bolsas basura baño', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '37', name: 'Jabón manos', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '38', name: 'Papel higiénico', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '39', name: 'Bayeta microfibra', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '40', name: 'Lavavajillas', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '41', name: 'Fregasuelos', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '42', name: 'Estropajos', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '43', name: 'Limpiapaellas', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '44', name: 'Desinfectante', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '45', name: 'Lejía', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '46', name: 'Escobas', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '47', name: 'Fregonas', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+  { id: '48', name: 'Cubos basura', category: CATEGORIES.LIMPIEZA, stock: 0, price: 0 },
+
+  // COMPRAS BARRA
+  { id: '49', name: 'Xatos vino', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '50', name: 'Vasos cubata', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '51', name: 'Vasos chupito', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '52', name: 'Coca-Cola litro', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '53', name: 'F. Limón litro', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '54', name: 'F. Naranja litro', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '55', name: 'Spritte 2L.', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '56', name: 'Tónica', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '57', name: 'Bebida energética', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '58', name: 'Zumo piña', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '59', name: 'Quintos', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '60', name: 'Mixta', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '61', name: 'Cerveza sin alcohol', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '62', name: 'Cerveza sin gluten', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '63', name: 'Vermouth blanco', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '64', name: 'Vermouth rojo', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '65', name: 'Vino blanco', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '66', name: 'Cazalla', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '67', name: 'Cazalla polvora', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '68', name: 'Larios 12', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '69', name: 'Larios Rose', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '70', name: 'Brugal', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '71', name: 'JB', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '72', name: 'Absolut', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '73', name: 'Tequila fresa', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '74', name: 'Hipopotamo', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '75', name: 'Jaguer 1 L.', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '76', name: 'Fireball', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '77', name: 'Licor melón', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '78', name: 'Picadita mostaza', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '79', name: 'Picadita chili', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '80', name: 'Hielo', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '81', name: 'Tequila Jose Cuervo', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '82', name: 'Sal', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+  { id: '83', name: 'Limones', category: CATEGORIES.BARRA, stock: 0, price: 0 },
+];
